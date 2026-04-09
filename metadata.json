@@ -1,0 +1,7 @@
+{
+  "name": "FinancePro MEI - Gestão Financeira Inteligente",
+  "description": "Um sistema profissional de gestão financeira para MEIs com controle de contas a pagar, receber, fluxo de caixa e insights por IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
